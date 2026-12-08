@@ -1,0 +1,99 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/about/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/category/[id]/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/collection/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/content-policy/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/countries/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/dmca/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/live-tv/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/live/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/movie/[id]/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/movies/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/news/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/offline/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/privacy-policy/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/privacypol/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/privacypolicy/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/series/[id]/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/series/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/sports/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/terms/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/watch/ep/[id]/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ],
+    "[project]/src/app/watch/movie/[id]/page": [
+      "static/media/mona_sans_var-s.p.e07c0876.woff2",
+      "static/media/797e433ab948586e-s.p.29207c2f.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

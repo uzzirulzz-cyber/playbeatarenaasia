@@ -1,0 +1,1040 @@
+{
+  "audit": {
+    "generatedAt": "2026-10-16T18:22:33.231Z",
+    "base": "https://stream.playbeattv.buzz",
+    "deploymentSha": "96a7246b2c8b856dde76aa7813814de974a6ba79",
+    "tool": "scripts/seo-audit.mjs v2"
+  },
+  "summary": {
+    "result": "PASS",
+    "urlsExamined": 40,
+    "indexableUrls": 36,
+    "httpErrors": 0,
+    "problems": 0,
+    "warnings": 0,
+    "duplicateTitles": 0,
+    "duplicateDescriptions": 0,
+    "canonicalErrors": 0,
+    "brokenInternalLinks": 0
+  },
+  "checks": {
+    "titles": {
+      "validated": 36,
+      "duplicates": 0
+    },
+    "descriptions": {
+      "validated": 36,
+      "duplicates": 0
+    },
+    "canonicals": {
+      "errors": 0
+    },
+    "robots": {
+      "robotsTxtStatus": 200,
+      "sitemapDeclared": true,
+      "verificationFile": {
+        "path": "/google6512a067cc9e5944.html",
+        "status": 200
+      }
+    },
+    "sitemap": {
+      "status": 200,
+      "urls": 36,
+      "issues": {
+        "not200": 0,
+        "duplicates": 0,
+        "wrongHost": 0,
+        "queryParams": 0,
+        "streamUrls": 0
+      },
+      "indexableMissingFromSitemap": []
+    },
+    "redirects": [
+      {
+        "path": "/live",
+        "status": 308,
+        "location": "https://stream.playbeattv.buzz/live-tv"
+      },
+      {
+        "path": "/privacypol",
+        "status": 308,
+        "location": "https://stream.playbeattv.buzz/privacy-policy"
+      },
+      {
+        "path": "/privacypolicy",
+        "status": 308,
+        "location": "https://stream.playbeattv.buzz/privacy-policy"
+      }
+    ],
+    "h1": {
+      "pagesWithoutH1": 0,
+      "pagesWithMultipleH1s": 0
+    },
+    "openGraph": {
+      "missingOgTitle": 0,
+      "missingOgImage": 0
+    },
+    "structuredData": {
+      "pagesWithJsonLd": 36,
+      "parseErrors": 0,
+      "typesSeen": [
+        "WebSite",
+        "WebPage",
+        "CollectionPage"
+      ]
+    },
+    "mobile": {
+      "missingViewport": 0,
+      "missingLang": 0
+    },
+    "content": {
+      "thinPages": []
+    },
+    "internalLinks": {
+      "uniqueChecked": 36,
+      "broken": []
+    }
+  },
+  "rows": [
+    {
+      "url": "https://stream.playbeattv.buzz/",
+      "title": "Playbeat TV — Watch Free Live TV Channels Worldwide",
+      "description": "Discover public free-to-air TV channels worldwide on Playbeat TV. Explore live news, sports, movies, music, kids&#x27; channels and more.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/"
+      ],
+      "robots": "",
+      "ogTitle": "Playbeat TV — Watch Free Live TV Channels Worldwide",
+      "ogUrl": "https://stream.playbeattv.buzz",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Stream the extraordinary."
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 1799
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/live-tv",
+      "title": "Free Live TV Channels by Country &amp; Category — Playbeat TV",
+      "description": "Explore live television channels by country, language and category. Find available free-to-air streams and watch on supported devices.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/live-tv"
+      ],
+      "robots": "",
+      "ogTitle": "Free Live TV Channels by Country &amp; Category — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/live-tv",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Free Live TV Channels by Country &amp; Category"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 341
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/movies",
+      "title": "Free Movie TV Channels &amp; Cinema — Playbeat TV",
+      "description": "Free-to-air movie channels running classics, cult favorites and mainstream cinema around the clock. Popcorn optional.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/movies"
+      ],
+      "robots": "",
+      "ogTitle": "Free Movie TV Channels &amp; Cinema — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/movies",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Movies"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 246
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/series",
+      "title": "Live Drama &amp; TV Series Channels — Playbeat TV",
+      "description": "Drama, telenovelas, sitcoms and serialized storytelling — dedicated series channels streaming live, no subscription and no account.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/series"
+      ],
+      "robots": "",
+      "ogTitle": "Live Drama &amp; TV Series Channels — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/series",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Series"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 244
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/sports",
+      "title": "Live Sports TV Channels Worldwide — Playbeat TV",
+      "description": "Match coverage, action sports and outdoor adventure from channels built for fans. The whistle never stops here.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/sports"
+      ],
+      "robots": "",
+      "ogTitle": "Live Sports TV Channels Worldwide — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/sports",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Sports"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 245
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/news",
+      "title": "Live International News TV Channels — Playbeat TV",
+      "description": "Round-the-clock breaking news, market coverage and world affairs from broadcasters on every continent. When a story breaks, it breaks here first.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/news"
+      ],
+      "robots": "",
+      "ogTitle": "Live International News TV Channels — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/news",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "News"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 243
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/countries",
+      "title": "Live TV Channels by Country — Playbeat TV",
+      "description": "Browse the international television directory by country and discover available public channels from different regions.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/countries"
+      ],
+      "robots": "",
+      "ogTitle": "Live TV Channels by Country — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/countries",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Browse by country"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 582
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/about",
+      "title": "About Playbeat TV — Global Live TV Directory",
+      "description": "Learn about Playbeat TV, its channel directory, public streaming sources and how viewers discover free-to-air television.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/about"
+      ],
+      "robots": "",
+      "ogTitle": "About Playbeat TV — Global Live TV Directory",
+      "ogUrl": "https://stream.playbeattv.buzz/about",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "About Playbeat TV"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 414
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/privacy-policy",
+      "title": "Privacy Policy — Playbeat TV",
+      "description": "Read the Playbeat TV Privacy Policy to understand local browser preferences, hosting-related data handling and third-party streams.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/privacy-policy"
+      ],
+      "robots": "",
+      "ogTitle": "Privacy Policy — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/privacy-policy",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Privacy Policy"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 528
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/terms",
+      "title": "Terms of Service — Playbeat TV",
+      "description": "Review the Playbeat TV Terms of Service, acceptable-use conditions, third-party broadcasting policies and service limitations.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/terms"
+      ],
+      "robots": "",
+      "ogTitle": "Terms of Service — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/terms",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Terms of Service"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 626
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/dmca",
+      "title": "DMCA &amp; Copyright Policy — Playbeat TV",
+      "description": "Learn how copyright owners can report concerns about television channels listed in the Playbeat TV directory.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/dmca"
+      ],
+      "robots": "",
+      "ogTitle": "DMCA &amp; Copyright Policy — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/dmca",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "DMCA &amp; Copyright Policy"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 572
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/content-policy",
+      "title": "Content Sourcing &amp; Streaming Policy — Playbeat TV",
+      "description": "Understand the Playbeat TV content sourcing guidelines, excluded streams, copyright considerations and channel removal process.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/content-policy"
+      ],
+      "robots": "",
+      "ogTitle": "Content Sourcing &amp; Streaming Policy — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/content-policy",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Content Policy"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "WebPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 462
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/animation",
+      "title": "Animation TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Anime networks, classic cartoons and modern animation — drawn worlds that keep running twenty-four seven.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/animation"
+      ],
+      "robots": "",
+      "ogTitle": "Animation TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/animation",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Animation"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 236
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/auto",
+      "title": "Auto TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Car shows, motorsport coverage and everything else that happens on four wheels.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/auto"
+      ],
+      "robots": "",
+      "ogTitle": "Auto TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/auto",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Auto"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 232
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/business",
+      "title": "Business TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Business news, market analysis and entrepreneurship from the world&#x27;s financial broadcasters. The ticker never sleeps.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/business"
+      ],
+      "robots": "",
+      "ogTitle": "Business TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/business",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Business"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 237
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/classic",
+      "title": "Classic TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Vintage series, retro cinema and nostalgia channels keeping broadcast history alive, one rerun at a time.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/classic"
+      ],
+      "robots": "",
+      "ogTitle": "Classic TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/classic",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Classic"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 242
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/comedy",
+      "title": "Comedy TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Sitcom reruns, stand-up specials and sketch-comedy channels stuck on a permanent laugh track.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/comedy"
+      ],
+      "robots": "",
+      "ogTitle": "Comedy TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/comedy",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Comedy"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 246
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/cooking",
+      "title": "Cooking TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Cook-along shows, chef competitions and food trails covering every cuisine on the map.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/cooking"
+      ],
+      "robots": "",
+      "ogTitle": "Cooking TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/cooking",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Cooking"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 236
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/culture",
+      "title": "Culture TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Museums, performing arts and cultural programming from broadcasters preserving local heritage around the globe.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/culture"
+      ],
+      "robots": "",
+      "ogTitle": "Culture TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/culture",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Culture"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 236
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/documentary",
+      "title": "Documentary &amp; Science TV Channels — Playbeat TV",
+      "description": "Discover television channels featuring nature, history, science, culture and documentary programming from public broadcasters.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/documentary"
+      ],
+      "robots": "",
+      "ogTitle": "Documentary &amp; Science TV Channels — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/documentary",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Documentary"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 236
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/education",
+      "title": "Education TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Lectures, language courses and skill-building channels that turn the television into a classroom.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/education"
+      ],
+      "robots": "",
+      "ogTitle": "Education TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/education",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Education"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 234
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/entertainment",
+      "title": "Entertainment TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Talk shows, variety formats, celebrity programming and general entertainment — the channels people leave on all day.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/entertainment"
+      ],
+      "robots": "",
+      "ogTitle": "Entertainment TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/entertainment",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Entertainment"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 240
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/family",
+      "title": "Family TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "All-ages programming designed for watching as a family — game shows, movies and gentle comedy.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/family"
+      ],
+      "robots": "",
+      "ogTitle": "Family TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/family",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Family"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 234
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/general",
+      "title": "General TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "A mixed bag of general-interest channels covering news, entertainment and everyday television from around the world — the easiest place to channel-surf.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/general"
+      ],
+      "robots": "",
+      "ogTitle": "General TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/general",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "General"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 239
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/kids",
+      "title": "Kids TV Channels &amp; Cartoons — Playbeat TV",
+      "description": "Explore children&#x27;s television channels offering cartoons, animation, educational shows and family entertainment.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/kids"
+      ],
+      "robots": "",
+      "ogTitle": "Kids TV Channels &amp; Cartoons — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/kids",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Kids"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 240
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/legislative",
+      "title": "Legislative TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Parliaments, congresses and public-affairs sessions broadcast live — democracy, unedited.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/legislative"
+      ],
+      "robots": "",
+      "ogTitle": "Legislative TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/legislative",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Legislative"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 231
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/lifestyle",
+      "title": "Lifestyle TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Home, fashion, wellness and reality formats that make everyday life feel a little more aspirational.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/lifestyle"
+      ],
+      "robots": "",
+      "ogTitle": "Lifestyle TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/lifestyle",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Lifestyle"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 237
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/music",
+      "title": "Music TV Channels &amp; Live Entertainment — Playbeat TV",
+      "description": "Discover free-to-air music television channels featuring music videos, concerts and entertainment programming from worldwide broadcasters.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/music"
+      ],
+      "robots": "",
+      "ogTitle": "Music TV Channels &amp; Live Entertainment — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/music",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Music"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 243
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/outdoor",
+      "title": "Outdoor TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Hunting, fishing, hiking and adventure channels for people who would rather be outside right now.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/outdoor"
+      ],
+      "robots": "",
+      "ogTitle": "Outdoor TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/outdoor",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Outdoor"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 239
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/public",
+      "title": "Public TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Publicly funded channels delivering news, culture and civic programming as a public service.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/public"
+      ],
+      "robots": "",
+      "ogTitle": "Public TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/public",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Public"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 230
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/relax",
+      "title": "Relax TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Ambient scenery, fireplace loops and calming visuals for background viewing while you do everything else.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/relax"
+      ],
+      "robots": "",
+      "ogTitle": "Relax TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/relax",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Relax"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 230
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/religious",
+      "title": "Religious TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Services, devotionals, gospel music and faith-based teaching from channels of every tradition, streaming free and ungated.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/religious"
+      ],
+      "robots": "",
+      "ogTitle": "Religious TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/religious",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Religious"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 240
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/science",
+      "title": "Science TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Science and discovery channels covering space, nature and the technology shaping tomorrow.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/science"
+      ],
+      "robots": "",
+      "ogTitle": "Science TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/science",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Science"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 226
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/shop",
+      "title": "Shop TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Teleshopping and auction channels streaming deals around the clock — window shopping for the couch-bound.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/shop"
+      ],
+      "robots": "",
+      "ogTitle": "Shop TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/shop",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Shop"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 234
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/travel",
+      "title": "Travel TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Travel guides, destination documentaries and wanderlust programming for the permanently homesick-at-home.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/travel"
+      ],
+      "robots": "",
+      "ogTitle": "Travel TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/travel",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Travel"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 235
+    },
+    {
+      "url": "https://stream.playbeattv.buzz/category/weather",
+      "title": "Weather TV Channels — Live &amp; Free — Playbeat TV",
+      "description": "Live weather channels and radar loops for planners, pilots and storm watchers.",
+      "canonicals": [
+        "https://stream.playbeattv.buzz/category/weather"
+      ],
+      "robots": "",
+      "ogTitle": "Weather TV Channels — Live &amp; Free — Playbeat TV",
+      "ogUrl": "https://stream.playbeattv.buzz/category/weather",
+      "ogImage": "https://stream.playbeattv.buzz/brand/logo-full.png",
+      "twitterCard": "summary_large_image",
+      "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+      "lang": "en",
+      "h1s": [
+        "Weather"
+      ],
+      "jsonLdBlocks": 2,
+      "jsonLdTypes": [
+        "WebSite",
+        "CollectionPage"
+      ],
+      "jsonLdParseErrors": 0,
+      "words": 235
+    }
+  ],
+  "warnings": [],
+  "problems": [],
+  "sitemapUrls": [
+    "https://stream.playbeattv.buzz/",
+    "https://stream.playbeattv.buzz/live-tv",
+    "https://stream.playbeattv.buzz/movies",
+    "https://stream.playbeattv.buzz/series",
+    "https://stream.playbeattv.buzz/sports",
+    "https://stream.playbeattv.buzz/news",
+    "https://stream.playbeattv.buzz/countries",
+    "https://stream.playbeattv.buzz/about",
+    "https://stream.playbeattv.buzz/content-policy",
+    "https://stream.playbeattv.buzz/dmca",
+    "https://stream.playbeattv.buzz/privacy-policy",
+    "https://stream.playbeattv.buzz/terms",
+    "https://stream.playbeattv.buzz/category/animation",
+    "https://stream.playbeattv.buzz/category/auto",
+    "https://stream.playbeattv.buzz/category/business",
+    "https://stream.playbeattv.buzz/category/classic",
+    "https://stream.playbeattv.buzz/category/comedy",
+    "https://stream.playbeattv.buzz/category/cooking",
+    "https://stream.playbeattv.buzz/category/culture",
+    "https://stream.playbeattv.buzz/category/documentary",
+    "https://stream.playbeattv.buzz/category/education",
+    "https://stream.playbeattv.buzz/category/entertainment",
+    "https://stream.playbeattv.buzz/category/family",
+    "https://stream.playbeattv.buzz/category/general",
+    "https://stream.playbeattv.buzz/category/kids",
+    "https://stream.playbeattv.buzz/category/legislative",
+    "https://stream.playbeattv.buzz/category/lifestyle",
+    "https://stream.playbeattv.buzz/category/music",
+    "https://stream.playbeattv.buzz/category/outdoor",
+    "https://stream.playbeattv.buzz/category/public",
+    "https://stream.playbeattv.buzz/category/relax",
+    "https://stream.playbeattv.buzz/category/religious",
+    "https://stream.playbeattv.buzz/category/science",
+    "https://stream.playbeattv.buzz/category/shop",
+    "https://stream.playbeattv.buzz/category/travel",
+    "https://stream.playbeattv.buzz/category/weather"
+  ]
+}

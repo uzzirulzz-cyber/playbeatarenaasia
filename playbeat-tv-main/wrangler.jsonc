@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "playbeat-live",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-16",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "account_id": "334b708ffc14a0b4d48ebfa47634b423",
+  "vars": {
+    "XTREAM_BASE": "http://stream.playbeat.live:80"
+  },
+  "routes": [
+    { "pattern": "playbeat.live", "custom_domain": true }
+  ]
+}
