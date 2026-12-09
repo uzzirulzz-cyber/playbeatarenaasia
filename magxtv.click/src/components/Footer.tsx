@@ -19,7 +19,8 @@ export default function Footer() {
           </div>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/50">
             Free live TV from public free-to-air streams. {catalog ? catalog.channels.length.toLocaleString() : '4,800+'} channels
-            across news, sports, movies, series, music and kids — no account, no sign-up, no tracking.
+            across news, sports, movies, series, music and kids — no account, no sign-up. Free thanks to
+            non-intrusive ads (see the About page for our privacy policy).
           </p>
           <p className="mt-5 flex items-center gap-2 text-[11px] tracking-label uppercase text-white/35">
             <ShieldCheck className="h-4 w-4 text-gold/70" /> Your lists never leave this browser

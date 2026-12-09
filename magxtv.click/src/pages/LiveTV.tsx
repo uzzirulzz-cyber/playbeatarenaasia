@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router';
 import { Search, Shuffle } from 'lucide-react';
 import { useCatalog } from '@/App';
 import ChannelCard from '@/components/ChannelCard';
+import AdSlot from '@/components/AdSlot';
 
 const PAGE_SIZE = 48;
 
@@ -133,6 +134,8 @@ export default function LiveTV({ forcedCat, title }: { forcedCat?: string; title
           No channels match your filters. Try clearing the search or picking another category.
         </p>
       )}
+
+      <AdSlot slot="1234567891" />
 
       {pages > 1 && (
         <div className="mt-10 flex items-center justify-center gap-3">

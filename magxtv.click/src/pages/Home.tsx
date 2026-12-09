@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, Globe2, MonitorPlay, Play, Radio, Signal, Sp
 import { useCatalog } from '@/App';
 import { heroFor, type Channel } from '@/lib/catalog';
 import ChannelRow from '@/components/ChannelRow';
+import AdSlot from '@/components/AdSlot';
 
 const RAILS: { title: string; cat: string; take: number; eyebrow: string }[] = [
   { title: 'Sports Arena', cat: 'sports', take: 14, eyebrow: 'Every match, live' },
@@ -221,8 +222,15 @@ export default function Home() {
           </div>
         </section>
 
-        {rails.map((r) => (
-          <ChannelRow key={r.cat} title={r.title} categoryId={r.cat} channels={r.channels} eyebrow={r.eyebrow} />
+        {rails.map((r, i) => (
+          <div key={r.cat}>
+            {i === 3 && (
+              <div className="px-5 md:px-10">
+                <AdSlot slot="1234567890" />
+              </div>
+            )}
+            <ChannelRow title={r.title} categoryId={r.cat} channels={r.channels} eyebrow={r.eyebrow} />
+          </div>
         ))}
       </div>
     </div>

@@ -5,6 +5,7 @@ import { useCatalog } from '@/App';
 import { getFavorites, pushRecent, toggleFavorite } from '@/lib/lists';
 import Player from '@/components/Player';
 import ChannelRow from '@/components/ChannelRow';
+import AdSlot from '@/components/AdSlot';
 
 export default function Watch() {
   const { id } = useParams();
@@ -110,6 +111,7 @@ export default function Watch() {
       </div>
 
       <ChannelRow title="More like this" categoryId={channel.cats[0]} channels={related} eyebrow="Keep watching" />
+      <AdSlot slot="1234567892" />
     </div>
   );
 }

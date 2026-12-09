@@ -40,6 +40,14 @@ export default function About() {
             directly from your browser to each broadcaster's servers, which may log standard connection data
             under their own policies.
           </p>
+          <p className="mt-3">
+            MAGX TV is funded by advertising served through{' '}
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noreferrer" className="text-gold-bright hover:underline">Google AdSense</a>.
+            Google and its partners may use cookies to serve and measure ads, including personalized ads where
+            permitted. You can control ad personalization in your{' '}
+            <a href="https://myadcenter.google.com/" target="_blank" rel="noreferrer" className="text-gold-bright hover:underline">Google My Ad Center</a>{' '}
+            or block the AdSense script entirely — every channel still plays.
+          </p>
         </section>
 
         <section>
