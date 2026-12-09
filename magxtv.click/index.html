@@ -20,8 +20,27 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8299018145418498"
       crossorigin="anonymous"
     ></script>
+    <!-- Google Tag Manager (GTM-5GCWTFLR): manages analytics/marketing tags
+         (GA4 etc.) from the GTM console. dataLayer is initialized first so
+         tags can also be pushed from the app if needed. -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5GCWTFLR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
   </head>
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-5GCWTFLR"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+        title="Google Tag Manager"
+      ></iframe>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

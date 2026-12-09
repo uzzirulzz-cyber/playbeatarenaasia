@@ -36,7 +36,8 @@ export default function About() {
           <h2 className="font-display text-xl text-cream">Your privacy</h2>
           <p className="mt-3">
             Favorites and recently watched are stored in your browser's local storage only — they never leave
-            your device. Clearing site data resets them. We run no analytics of our own. Video requests go
+            your device. Clearing site data resets them. We run no first-party analytics database; basic
+            measurement and advertising tags are loaded through Google Tag Manager (see below). Video requests go
             directly from your browser to each broadcaster's servers, which may log standard connection data
             under their own policies.
           </p>
